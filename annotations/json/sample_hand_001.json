@@ -1,0 +1,145 @@
+{
+    "image_filename": "sample_hand_001.jpg",
+    "image_width": 1920,
+    "image_height": 1080,
+    "hands": [
+        {
+            "hand_id": 1,
+            "label": "Right",
+            "bbox": [
+                550,
+                100,
+                850,
+                980
+            ],
+            "landmarks": [
+                {
+                    "id": 0,
+                    "x": 960,
+                    "y": 740,
+                    "visibility": 1
+                },
+                {
+                    "id": 1,
+                    "x": 800,
+                    "y": 620,
+                    "visibility": 1
+                },
+                {
+                    "id": 2,
+                    "x": 700,
+                    "y": 610,
+                    "visibility": 1
+                },
+                {
+                    "id": 3,
+                    "x": 640,
+                    "y": 605,
+                    "visibility": 1
+                },
+                {
+                    "id": 4,
+                    "x": 600,
+                    "y": 600,
+                    "visibility": 1
+                },
+                {
+                    "id": 5,
+                    "x": 820,
+                    "y": 380,
+                    "visibility": 1
+                },
+                {
+                    "id": 6,
+                    "x": 790,
+                    "y": 310,
+                    "visibility": 1
+                },
+                {
+                    "id": 7,
+                    "x": 770,
+                    "y": 250,
+                    "visibility": 1
+                },
+                {
+                    "id": 8,
+                    "x": 750,
+                    "y": 200,
+                    "visibility": 1
+                },
+                {
+                    "id": 9,
+                    "x": 960,
+                    "y": 340,
+                    "visibility": 1
+                },
+                {
+                    "id": 10,
+                    "x": 960,
+                    "y": 270,
+                    "visibility": 1
+                },
+                {
+                    "id": 11,
+                    "x": 960,
+                    "y": 210,
+                    "visibility": 1
+                },
+                {
+                    "id": 12,
+                    "x": 960,
+                    "y": 150,
+                    "visibility": 1
+                },
+                {
+                    "id": 13,
+                    "x": 1100,
+                    "y": 380,
+                    "visibility": 1
+                },
+                {
+                    "id": 14,
+                    "x": 1130,
+                    "y": 330,
+                    "visibility": 1
+                },
+                {
+                    "id": 15,
+                    "x": 1150,
+                    "y": 290,
+                    "visibility": 1
+                },
+                {
+                    "id": 16,
+                    "x": 1170,
+                    "y": 250,
+                    "visibility": 1
+                },
+                {
+                    "id": 17,
+                    "x": 1200,
+                    "y": 500,
+                    "visibility": 1
+                },
+                {
+                    "id": 18,
+                    "x": 1260,
+                    "y": 480,
+                    "visibility": 1
+                },
+                {
+                    "id": 19,
+                    "x": 1310,
+                    "y": 460,
+                    "visibility": 1
+                },
+                {
+                    "id": 20,
+                    "x": 1350,
+                    "y": 450,
+                    "visibility": 1
+                }
+            ]
+        }
+    ]
+}
